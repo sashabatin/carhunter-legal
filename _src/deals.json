@@ -1,39 +1,39 @@
 {
- "from": "2026-11-16",
- "to": "2026-11-23",
+ "from": "2026-11-23",
+ "to": "2026-11-30",
  "deals": [
   {
-   "id": "myauto-124082343",
-   "day": "2026-11-19",
-   "car": "Toyota RAV 4 2021",
+   "id": "myauto-124235943",
+   "day": "2026-11-30",
+   "car": "Toyota Land Cruiser 2019",
    "city": "Tbilisi",
-   "km": "159 000",
-   "price_usd": 11900,
-   "market_usd": 20000,
+   "km": "207 000",
+   "price_usd": 35000,
+   "market_usd": 58250,
    "off": 40,
-   "img": "/img/deals/myauto-124082343.webp"
+   "img": "/img/deals/myauto-124235943.webp"
   },
   {
-   "id": "myauto-124062099",
-   "day": "2026-11-16",
-   "car": "Audi A6 2011",
-   "city": "Batumi",
-   "km": "230 000",
-   "price_usd": 6000,
-   "market_usd": 9500,
-   "off": 37,
-   "img": "/img/deals/myauto-124062099.webp"
+   "id": "myauto-124206942",
+   "day": "2026-11-26",
+   "car": "Land Rover Discovery 4 / LR4 2013",
+   "city": "Tbilisi",
+   "km": "210 000",
+   "price_usd": 10300,
+   "market_usd": 14000,
+   "off": 26,
+   "img": "/img/deals/myauto-124206942.webp"
   },
   {
-   "id": "myauto-124100742",
-   "day": "2026-11-18",
-   "car": "Toyota RAV 4 2023",
-   "city": "Kutaisi",
-   "km": "105 000",
-   "price_usd": 15500,
-   "market_usd": 22500,
-   "off": 31,
-   "img": "/img/deals/myauto-124100742.webp"
+   "id": "myauto-124192086",
+   "day": "2026-11-28",
+   "car": "Mercedes-Benz GLB 200 2023",
+   "city": "Tbilisi",
+   "km": "87 000",
+   "price_usd": 24000,
+   "market_usd": 32300,
+   "off": 26,
+   "img": "/img/deals/myauto-124192086.webp"
   }
  ]
 }
