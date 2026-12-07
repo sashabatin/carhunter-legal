@@ -1,6 +1,6 @@
 {
- "from": "2026-11-23",
- "to": "2026-11-30",
+ "from": "2026-11-30",
+ "to": "2026-12-07",
  "deals": [
   {
    "id": "myauto-124235943",
@@ -14,26 +14,26 @@
    "img": "/img/deals/myauto-124235943.webp"
   },
   {
-   "id": "myauto-124206942",
-   "day": "2026-11-26",
-   "car": "Land Rover Discovery 4 / LR4 2013",
+   "id": "myauto-124278396",
+   "day": "2026-12-01",
+   "car": "Nissan Kicks 2023",
    "city": "Tbilisi",
-   "km": "210 000",
-   "price_usd": 10300,
-   "market_usd": 14000,
-   "off": 26,
-   "img": "/img/deals/myauto-124206942.webp"
+   "km": "72 000",
+   "price_usd": 7900,
+   "market_usd": 12000,
+   "off": 34,
+   "img": "/img/deals/myauto-124278396.webp"
   },
   {
-   "id": "myauto-124192086",
-   "day": "2026-11-28",
-   "car": "Mercedes-Benz GLB 200 2023",
-   "city": "Tbilisi",
-   "km": "87 000",
-   "price_usd": 24000,
-   "market_usd": 32300,
+   "id": "myauto-124357341",
+   "day": "2026-12-06",
+   "car": "Audi A7 2013",
+   "city": "Rustavi",
+   "km": "265 600",
+   "price_usd": 8500,
+   "market_usd": 11500,
    "off": 26,
-   "img": "/img/deals/myauto-124192086.webp"
+   "img": "/img/deals/myauto-124357341.webp"
   }
  ]
 }
