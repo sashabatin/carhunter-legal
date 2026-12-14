@@ -26,7 +26,7 @@ The market price on every deal is a real number: the median of the same model an
 
 - Everything happens in Telegram: a filter wizard (budget, discount, then optional make, age, mileage, customs, engine), deal cards in DM, a VIN check by text or photo, a garage of saved cars, a VIP channel.
 - Deal card fields: discount (`WOW -27%`), make model year, engine, mileage, price (lari and USD), market price with sample size, city, customs status, link to the listing, buttons (Spot on / Not for me / Save).
-- Free demo: 7 days, 5 cars a day, 2 VIN checks for the whole demo. The clock starts with the first car that arrives (or a VIN check, or after 3 days with no car), no card. The site states these numbers.
+- Free demo: 7 days, up to 15 cars a day (a newcomer's first days ramp up: 6, then 12), 3 VIN checks for the whole demo. The clock starts with the first car that arrives (or a VIN check, or after 3 days with no car), no card. The site states these numbers.
 - Plans (shown in the bot): 7-day pass €5 (one payment, no auto-renewal, 7 VIN checks), VIP €14 / month (30 VIN checks, plain price, no promo since 2026-10-30), PRO €49 / month (100 VIN checks).
 - Payment goes through Tribute inside Telegram. The bot never sees the card; the charge is made by TRBT Limited (Cyprus, HE 443898), which is what the bank statement shows. Fear of paying a new bot is real and must be answered openly.
 

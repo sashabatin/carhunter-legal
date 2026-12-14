@@ -29,8 +29,8 @@ TRIBUTE = {"fast": "https://web.tribute.tg/p/IGD",
 
 # The bot's numbers, in ONE place: change them here when the bot env changes.
 TRIAL_DAYS = 7           # bot env TRIAL_DAYS
-TRIAL_VIN = 2            # bot env VIN_QUOTA_TRIAL
-TRIAL_CARS = 5           # bot env DEMO_DM_PER_DAY
+TRIAL_VIN = 3            # bot env VIN_QUOTA_TRIAL
+TRIAL_CARS = 15          # bot env DEMO_DM_PER_DAY; a newcomer's first days ramp up, so texts say "up to"
 # (id, shown name, EUR, period, VIN checks per period, filters, garage); None = unlimited. The
 # ladder of 29.10: a one-off 7-day pass, VIP as the plain price (no promo since 30.10), PRO as the
 # anchor. The pass's shown name is per language (T "pass_name"). Bot: users._VIN_QUOTA_DEFAULTS.
@@ -158,7 +158,7 @@ T = {
         "plans_h": "Plans and payment",
         "trial_h": "Not ready to pay?",
         "trial_sub": "Free and no card. The clock starts with your first car. When it ends, it just stops: nothing is charged.",
-        "trial_items": lambda v: [f"{TRIAL_CARS} deals a day in your messages", "VIP channel", f"{v} VIN checks in total"],
+        "trial_items": lambda v: [f"Up to {TRIAL_CARS} deals a day in your messages", "VIP channel", f"{v} VIN checks in total"],
         "trial_go": "Start free",
         "plans_note": lambda w, m1, m2: f"VIP and PRO run until you cancel. The pass ends by itself after 7 days, with no auto-renewal. VIN checks: {w} on the pass, {m1} or {m2} a month on VIP and PRO.",
         "period": {"week": "/ 7 days", "month": "/ month"},
@@ -219,7 +219,7 @@ T = {
         "plans_h": "Тарифы и оплата",
         "trial_h": "Не готов платить?",
         "trial_sub": "Бесплатно и без карты. Отсчёт пойдёт с первой машины. Когда закончится, просто остановится: ничего не спишется.",
-        "trial_items": lambda v: [f"{TRIAL_CARS} сделок в день в личку", "VIP-канал", f"{v} {ru_plural(v, 'проверка', 'проверки', 'проверок')} VIN на весь срок"],
+        "trial_items": lambda v: [f"До {TRIAL_CARS} сделок в день в личку", "VIP-канал", f"{v} {ru_plural(v, 'проверка', 'проверки', 'проверок')} VIN на весь срок"],
         "trial_go": "Начать бесплатно",
         "plans_note": lambda w, m1, m2: f"VIP и PRO действуют, пока не отменишь. Пропуск заканчивается сам через 7 дней, без автопродления. Проверки VIN: {w} на пропуске, {m1} или {m2} в месяц на VIP и PRO.",
         "period": {"week": "/ 7 дней", "month": "/ мес"},
@@ -281,7 +281,7 @@ T = {
         "plans_h": "ტარიფები და გადახდა",
         "trial_h": "ჯერ არ ხარ მზად გადასახდელად?",
         "trial_sub": "უფასოდ და ბარათის გარეშე. ათვლა პირველი მანქანიდან იწყება. როცა დასრულდება, უბრალოდ გაჩერდება: არაფერი ჩამოგეჭრება.",
-        "trial_items": lambda v: [f"დღეში {TRIAL_CARS} შეთავაზება პირად შეტყობინებებში", "VIP-არხი", f"სულ {v} VIN-შემოწმება"],
+        "trial_items": lambda v: [f"დღეში {TRIAL_CARS}-მდე შეთავაზება პირად შეტყობინებებში", "VIP-არხი", f"სულ {v} VIN-შემოწმება"],
         "trial_go": "დაიწყე უფასოდ",
         "plans_note": lambda w, m1, m2: f"VIP და PRO მოქმედებს, სანამ არ გააუქმებ. 7-დღიანი წვდომა თავად სრულდება, ავტომატური გაგრძელების გარეშე. VIN-შემოწმებები: 7-დღიან წვდომაზე {w}, VIP-სა და PRO-ზე თვეში {m1} ან {m2}.",
         "period": {"week": "/ 7 დღე", "month": "/ თვე"},
@@ -343,7 +343,7 @@ T = {
         "plans_h": "پلن‌ها و پرداخت",
         "trial_h": "هنوز آمادهٔ پرداخت نیستی؟",
         "trial_sub": "رایگان و بدون کارت. شمارش از اولین خودرو شروع می‌شود. وقتی تمام شود، فقط متوقف می‌شود: هیچ پولی کسر نمی‌شود.",
-        "trial_items": lambda v: [f"روزی {num('fa', TRIAL_CARS)} پیشنهاد در پیام‌هایت", "کانال VIP", f"در کل {v} بررسی VIN"],
+        "trial_items": lambda v: [f"روزی تا {num('fa', TRIAL_CARS)} پیشنهاد در پیام‌هایت", "کانال VIP", f"در کل {v} بررسی VIN"],
         "trial_go": "شروع رایگان",
         "plans_note": lambda w, m1, m2: f"VIP و PRO تا وقتی لغوشان نکنی فعال می‌مانند. دسترسی ۷ روزه خودش تمام می‌شود و تمدید خودکار ندارد. بررسی‌های VIN: در دسترسی ۷ روزه {w}، در VIP و PRO ماهی {m1} یا {m2}.",
         "period": {"week": "/ ۷ روز", "month": "/ ماه"},
